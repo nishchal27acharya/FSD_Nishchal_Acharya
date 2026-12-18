@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS | Nishchal Acharya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container"><a class="navbar-brand" href="index.html">Nishchal <span>Acharya.</span></a><button
+                class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="full-stack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link " href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link " href="projects.html">My Works</a></li>
+                    <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="page-hero">
+        <div class="container"><span class="tag">03 / Visual presentation</span>
+            <h1>CSS – Cascading Style Sheets</h1>
+            <p>CSS controls the appearance of webpages, including colour, typography, spacing, layout and responsive
+                behaviour.</p>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Definition and importance</h2>
+                        <p>CSS is a stylesheet language describing how HTML elements should appear. It separates
+                            presentation from content and helps create a consistent visual identity.</p>
+                        <div class="example"><b>Example:</b> One shared stylesheet can give every page the same heading
+                            colour, button style and spacing.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Types of CSS</h2>
+                        <p>Inline CSS is written on an element; internal CSS is placed in a style element on one page;
+                            external CSS is stored in a separate file and reused across pages. External CSS is generally
+                            easiest to maintain for multi-page sites.</p>
+                        <div class="example"><b>Example:</b> A shared external stylesheet can style all buttons and
+                            cards consistently.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Selectors and properties</h2>
+                        <p>Selectors target elements using element names, classes, IDs, attributes or pseudo-classes.
+                            Properties such as colour, background, font-size, border and display control their
+                            appearance.</p>
+                        <div class="example"><b>Example:</b> A class selector can give all profile cards rounded
+                            corners, a subtle shadow and internal spacing.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>CSS box model</h2>
+                        <p>Each element contains content, padding, border and margin. Padding adds space inside the
+                            border, while margin adds space outside it.</p>
+                        <div class="example"><b>Example:</b> Padding creates space between button text and its edge;
+                            margin separates the button from nearby elements.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Flexbox and Grid</h2>
+                        <p>Flexbox arranges items along a row or column and helps with alignment. CSS Grid creates
+                            layouts with rows and columns.</p>
+                        <div class="example"><b>Example:</b> Flexbox can align a logo and menu links; Grid can arrange a
+                            photo gallery into three columns.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Responsive design</h2>
+                        <p>Responsive design adapts a page to different screen sizes using flexible widths, responsive
+                            images, layout tools and media queries.</p>
+                        <div class="example"><b>Example:</b> A three-column desktop card layout can become a single
+                            column on a phone.</div>
+                    </article>
+                </div>
+                <div class="col-12">
+                    <article class="cardbox">
+                        <h2>Working example: profile card</h2>
+                        <p>Hover over the card or tap it on a touch screen to see its visual effect.</p>
+                        <div class="profile-demo"><i class="bi bi-person-circle"></i>
+                            <h3>Alex Morgan</h3><b>Web Developer</b>
+                            <p>Interested in building accessible and responsive websites.</p>
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="example"><b>What this demonstrates:</b> CSS controls layout, typography, colours,
+                            borders, shadows, rounded corners and hover transitions.</div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-7">
+                    <h4>Nishchal Acharya</h4>
+                    <p>Junior Full Stack Developer interested in creating clean, responsive and useful web experiences
+                        while continuously improving my skills.</p>
+                    <div class="social"><a href="https://facebook.com/" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a><a href="https://instagram.com/"
+                            aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://github.com/"
+                            aria-label="GitHub"><i class="bi bi-github"></i></a></div>
+                </div>
+                <div class="col-md-5 text-md-end">
+                    <h5>Get in touch</h5><a class="email" href="mailto:ADD-YOUR-EMAIL">
+                        <a href="mailto:acharyanischal17@gmail.com">acharyanischal17@gmail.com</a>
+                    </a>
+                </div>
+            </div>
+            <hr><small>© 2026 Nishchal Acharya. All rights reserved.</small>
+        </div>
+    </footer><button id="top" class="btn btn-warning top">↑</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

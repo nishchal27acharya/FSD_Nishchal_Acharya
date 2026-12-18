@@ -1,0 +1,1 @@
+Profile photograph supplied by the portfolio owner.

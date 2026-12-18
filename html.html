@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML | Nishchal Acharya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container"><a class="navbar-brand" href="index.html">Nishchal <span>Acharya.</span></a><button
+                class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="full-stack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link " href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link " href="projects.html">My Works</a></li>
+                    <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="page-hero">
+        <div class="container"><span class="tag">02 / Web structure</span>
+            <h1>HTML – HyperText Markup Language</h1>
+            <p>HTML provides the structure and meaning of information displayed in a browser.</p>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Definition and purpose</h2>
+                        <p>HTML is the standard markup language used to organise webpage content. Elements identify
+                            headings, paragraphs, links, images, lists, tables and forms.</p>
+                        <div class="example"><b>Example:</b> A news article uses a heading, date, paragraphs, images and
+                            links. HTML identifies each part.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>History and development</h2>
+                        <p>HTML was created by Tim Berners-Lee around 1990 as part of the World Wide Web. It has
+                            developed to support richer content, semantic elements and modern form controls.</p>
+                        <div class="example"><b>Example:</b> HTML5 allows browsers to display audio and video using
+                            built-in elements.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Document structure</h2>
+                        <p>A document begins with a doctype declaration. The html element contains the page; head
+                            contains metadata and the title; body contains visible content.</p>
+                        <div class="example"><b>Example:</b> A personal webpage places its title in the head and its
+                            introduction, photograph and contact links in the body.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Common elements</h2>
+                        <p>Headings h1–h6 create hierarchy; p creates paragraphs; a creates links; img displays images;
+                            ul/ol/li create lists; table elements display tabular data.</p>
+                        <div class="example"><b>Example:</b> A skills page can use a heading, paragraph and list to
+                            describe a developer's abilities.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Tables and forms</h2>
+                        <p>Tables organise information into rows and columns. Forms collect user information using
+                            labels, input fields, selection controls and buttons.</p>
+                        <div class="example"><b>Example:</b> A registration form asks for a name and email. Required
+                            fields and email input types provide basic browser validation.</div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="cardbox">
+                        <h2>Semantic HTML</h2>
+                        <p>Semantic elements describe the purpose of content: header, nav, main, section, article and
+                            footer. They improve code readability and help assistive technologies understand page
+                            structure.</p>
+                        <div class="example"><b>Example:</b> A blog can use header for its title, nav for its menu,
+                            article for the post and footer for author details.</div>
+                    </article>
+                </div>
+                <div class="col-12">
+                    <article class="cardbox">
+                        <h2>Working example: registration form</h2>
+                        <p>Try the form. Browser validation checks required fields and email format. The information is
+                            not sent to a server.</p>
+                        <form id="registrationForm" class="demo">
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label" for="regName">Full name</label><input
+                                        id="regName" class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label" for="regEmail">Email</label><input
+                                        id="regEmail" type="email" class="form-control" required></div>
+                                <div class="col-12"><button class="btn btn-orange">Submit registration</button></div>
+                            </div>
+                        </form>
+                        <div id="registrationOutput" class="mt-3" aria-live="polite"></div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-7">
+                    <h4>Nishchal Acharya</h4>
+                    <p>Junior Full Stack Developer interested in creating clean, responsive and useful web experiences
+                        while continuously improving my skills.</p>
+                    <div class="social"><a href="https://facebook.com/" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a><a href="https://instagram.com/"
+                            aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://github.com/"
+                            aria-label="GitHub"><i class="bi bi-github"></i></a></div>
+                </div>
+                <div class="col-md-5 text-md-end">
+                    <h5>Get in touch</h5><a class="email" href="mailto:ADD-YOUR-EMAIL">
+                        <a href="mailto:acharyanischal17@gmail.com">acharyanischal17@gmail.com</a>
+                    </a>
+                </div>
+            </div>
+            <hr><small>© 2026 Nishchal Acharya. All rights reserved.</small>
+        </div>
+    </footer><button id="top" class="btn btn-warning top">↑</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
